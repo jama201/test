@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing di test</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a2e; line-height: 1.6; }
+    .hero { min-height: 90vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; background: linear-gradient(135deg, #4f46e5, #9333ea); color: #fff; }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; max-width: 36rem; opacity: .9; margin-bottom: 2rem; }
+    .btn { display: inline-block; padding: .9rem 2rem; background: #fff; color: #4f46e5; border-radius: 999px; font-weight: 600; text-decoration: none; transition: transform .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; max-width: 960px; margin: 0 auto; padding: 4rem 1.5rem; }
+    .card { padding: 1.5rem; border-radius: 12px; background: #f5f5fa; }
+    .card h3 { margin-bottom: .5rem; color: #4f46e5; }
+    .contact { text-align: center; padding: 3rem 1.5rem; background: #f5f5fa; }
+    .contact h2 { margin-bottom: 1rem; }
+    footer { text-align: center; padding: 1.5rem; font-size: .9rem; color: #666; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Benvenuto nel mio sito di prova</h1>
+    <p>Una landing page semplice, veloce e pubblicata con GitHub Pages.</p>
+    <a class="btn" href="#contatti">Contattami</a>
+  </header>
+
+  <section class="features">
+    <div class="card"><h3>Veloce</h3><p>Solo HTML e CSS, nessuna dipendenza.</p></div>
+    <div class="card"><h3>Responsive</h3><p>Si adatta a telefono, tablet e computer.</p></div>
+    <div class="card"><h3>Gratuita</h3><p>Ospitata gratis su GitHub Pages.</p></div>
+  </section>
+
+  <section class="contact" id="contatti">
+    <h2>Contatti</h2>
+    <p>Scrivimi a <a href="mailto:nome@example.com">nome@example.com</a></p>
+  </section>
+
+  <footer>&copy; 2026 Landing di test</footer>
+</body>
+</html>
